@@ -1,0 +1,16 @@
+# Python virtual environment
+.venv/
+
+# PyCharm settings
+.idea/
+
+# Python generated files
+__pycache__/
+*.pyc
+
+# Original datasets
+data/*.csv
+
+# Local DuckDB databases
+*.duckdb
+*.duckdb.wal
