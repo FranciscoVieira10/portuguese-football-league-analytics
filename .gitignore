@@ -11,6 +11,9 @@ __pycache__/
 # Original datasets
 data/*.csv
 
+# Processed datasets for Power BI
+data/processed/
+
 # Local DuckDB databases
 *.duckdb
 *.duckdb.wal
